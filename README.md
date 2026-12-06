@@ -8,4 +8,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2), continuação de 
 - INTELECTO: https://linnoff88-dev.github.io/arckhe-intelecto-instalacao/intelecto/
 - Repositório: https://github.com/linnoff88-dev/intelecto
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-intelecto-instalacao).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-intelecto-instalacao/).
